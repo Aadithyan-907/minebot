@@ -1,0 +1,30 @@
+/* GitHub-like header and layout */
+.github-header {
+  background-color: #24292e;
+  color: #fff;
+  padding: 8px 16px;
+  display: flex;
+  align-items: center;
+  font-family: 'Inter', sans-serif;
+}
+.github-header a {
+  color: #fff;
+  text-decoration: none;
+  margin-right: 16px;
+}
+.github-header .repo-name {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+.github-header .nav {
+  margin-left: auto;
+  display: flex;
+  gap: 12px;
+}
+.github-header .nav a {
+  color: #c9d1d9;
+  font-size: 0.9rem;
+}
+.github-header .nav a:hover {
+  color: #fff;
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MineHost - 24/7 Bot Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body class="minecraft-theme">
+    <div class="background-animation"></div>
+    
+    <div class="container">
+<header>
+    <h1>Mine<span>Host</span></h1>
+    <p>Deploy intelligent Minecraft bots instantly.</p>
+    <div class="insta">Instagram: <a href="https://instagram.com/therealaadithyan" target="_blank">@therealaadithyan</a></div>
+    <button id="themeToggle" class="toggle-btn">Toggle Light/Dark</button>
+</header>
+
+        <main>
+            <section class="glass-panel spawn-section">
+                <h2>Deploy New Bot</h2>
+                <form id="spawnForm">
+                    <div class="input-group">
+                        <label for="host">Server IP</label>
+                        <input type="text" id="host" placeholder="play.example.com" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="port">Port (Optional)</label>
+                        <input type="number" id="port" placeholder="25565">
+                    </div>
+                    <div class="input-group">
+                        <label for="botName">Bot Name</label>
+                        <input type="text" id="botName" placeholder="MyAwesomeBot" required>
+                    </div>
+                    <button type="submit" class="glow-on-hover">Spawn Bot into World</button>
+                </form>
+                <div id="spawnMessage" class="message hidden"></div>
+            </section>
+
+            <section class="glass-panel active-bots-section">
+                <h2>Active Bots</h2>
+                <div class="bots-grid" id="botsGrid">
+                    <!-- Bots will be injected here via JS -->
+                    <p class="empty-state">No active bots. Spawn one above!</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
